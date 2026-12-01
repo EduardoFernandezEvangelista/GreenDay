@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso negado | GreenDay</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container">
+    <section class="empty-state" style="margin: 10vh auto; max-width: 620px; text-align: center;">
+        <div class="empty-icon">🔒</div>
+        <h1>Acesso negado</h1>
+        <p>Seu perfil não possui permissão para acessar esta área do GreenDay.</p>
+        <a class="btn-link" href="/propriedades">Voltar para minhas propriedades →</a>
+    </section>
+</main>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script>
+</body>
+</html>
+
+

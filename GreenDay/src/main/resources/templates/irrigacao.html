@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenDay - Irrigação</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+
+<main class="container dashboard-main">
+    <section class="dashboard-welcome">
+        <div>
+            <span class="section-kicker">MANEJO HÍDRICO • FAZENDA ATIVA</span>
+            <h1>Irrigação 💧</h1>
+            <p>Planeje a irrigação por cultura e veja os parâmetros de referência antes de executar uma operação.</p>
+        </div>
+        <div class="modal-actions">
+            <button id="btn-executar-auto" class="btn-secondary" title="Agenda e inicia irrigações automaticamente">⚙️ Rotina automática</button>
+            <button id="btn-agendar-irrigacao" class="btn-primary">+ Agendar irrigação</button>
+        </div>
+    </section>
+
+    <section id="painel-plano-irrigacao" class="dashboard-panel hidden">
+        <div class="card-title">
+            <div>
+                <span class="section-kicker">PLANO DA CULTURA</span>
+                <h2 id="titulo-cultura-irrigacao">Selecione uma cultura</h2>
+            </div>
+        </div>
+        <div id="detalhes-plano-irrigacao" class="recommendation-grid"></div>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">MANEJO HÍDRICO</span><h2>Água aplicada • últimos 7 dias</h2>
+                <small id="grafico-agua-legenda" class="chart-caption">Carregando irrigações...</small></div>
+        </div>
+        <div class="css-chart" id="grafico-agua-semana"></div>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">HISTÓRICO E AGENDA</span><h2>Irrigações da fazenda</h2></div>
+        </div>
+        <div class="tabela-container">
+            <table id="tabela-irrigacoes">
+                <thead>
+                <tr>
+                    <th>Cultura</th>
+                    <th>Programada</th>
+                    <th>Lâmina</th>
+                    <th>Volume estimado</th>
+                    <th>Início</th>
+                    <th>Fim</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<div id="modal-agendar-irrigacao" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card modal-large">
+        <div class="modal-head">
+            <div>
+                <span class="eyebrow-page">NOVO AGENDAMENTO</span>
+                <h2>Programar irrigação</h2>
+            </div>
+            <button type="button" class="modal-close" id="fechar-modal-irrigacao" aria-label="Fechar">×</button>
+        </div>
+        <p class="form-help">A cultura é obrigatória. O GreenDay usa a área cadastrada e a lâmina para calcular o volume estimado.</p>
+
+        <form id="form-irrigacao">
+            <label for="irrigacao-cultura">Cultura</label>
+            <select id="irrigacao-cultura" required></select>
+            <div id="referencia-cultura-irrigacao" class="form-help"></div>
+
+            <label for="irrigacao-programada">Data e hora</label>
+            <input id="irrigacao-programada" type="datetime-local" required>
+
+            <div class="irrigacao-linha-lamina">
+                <label for="irrigacao-lamina">Lâmina planejada (mm)</label>
+                <button type="button" class="btn-secondary btn-sugerir-lamina" id="btn-sugerir-lamina">✨ Sugerir com IA</button>
+            </div>
+            <input id="irrigacao-lamina" type="number" min="0.1" step="0.1" required>
+            <div id="sugestao-ia-irrigacao" class="form-help hidden"></div>
+
+            <div id="volume-estimado-irrigacao" class="form-help">Volume estimado: —</div>
+
+            <label for="irrigacao-observacao">Observação</label>
+            <textarea id="irrigacao-observacao" rows="3" maxlength="500" placeholder="Ex.: irrigação antes do período de calor"></textarea>
+
+            <button type="submit" class="btn-primary">Salvar agendamento</button>
+        </form>
+        <div class="modal-actions">
+            <button type="button" class="btn-secondary" id="cancelar-modal-irrigacao">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/irrigacao.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script>
+</body>
+</html>
+
+

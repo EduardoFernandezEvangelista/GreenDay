@@ -1,0 +1,537 @@
+[
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "MILHO",
+    "mesInicio": 2,
+    "mesFim": 4,
+    "cicloMedioDias": 110,
+    "observacoes": "Safra verão semeada no início das chuvas, sobretudo em Rondônia, Pará e Amazonas; evitar excesso de umidade na colheita e consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento Agrícola de Risco Climático (ZARC)/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "MILHO_SAFRINHA",
+    "mesInicio": 8,
+    "mesFim": 10,
+    "cicloMedioDias": 95,
+    "observacoes": "Rótulo de safrinha: semeadura no período mais seco, dependente de irrigação ou de umidade residual do solo; confirmar a janela no zoneamento oficial da safra e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "SOJA",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 105,
+    "observacoes": "Semeadura no início do período chuvoso em Rondônia e no norte do Mato Grosso; cultivares de ciclo curto reduzem risco de déficit hídrico no enchimento de grãos. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "FEIJAO",
+    "mesInicio": 2,
+    "mesFim": 4,
+    "cicloMedioDias": 85,
+    "observacoes": "Feijão de sequeiro plantado após o início das chuvas; em áreas irrigadas é possível uma segunda safra no fim do ano. Verificar o zoneamento oficial da safra e orientação do engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "ARROZ",
+    "mesInicio": 1,
+    "mesFim": 3,
+    "cicloMedioDias": 120,
+    "observacoes": "Arroz de terras altas e de várzea semeado no auge das chuvas; atenção ao manejo de água e à colheita no início da seca. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "MANDIOCA",
+    "mesInicio": 8,
+    "mesFim": 10,
+    "cicloMedioDias": 300,
+    "observacoes": "Plantio no fim das chuvas para colheita no ano seguinte; ciclo pode variar de 8 a 12 meses conforme a cultivar e o destino (mesa ou indústria). Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "BANANA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 540,
+    "observacoes": "Período preferencial de plantio no fim das chuvas, com boa disponibilidade de umidade para o estabelecimento; primeira colheita cerca de 15 a 18 meses. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "CANA_DE_ACUCAR",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 420,
+    "observacoes": "Plantio de cana-safra no fim do período chuvoso, com colheita após 12 a 14 meses; evitar solos encharcados na implantação. Verificar zoneamento oficial da safra e orientação do engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "ALFACE",
+    "mesInicio": 6,
+    "mesFim": 8,
+    "cicloMedioDias": 45,
+    "observacoes": "Janela mais fresca e menos chuvosa do ano, favorável à alface; em regiões quentes usar cultivars tolerantes ao calor e sombrite. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "TOMATE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 90,
+    "observacoes": "Tomate rasteiro ou tutorado no período menos chuvoso, com irrigação controlada e manejo de doenças foliares. Confirmar a janela no zoneamento oficial da safra e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Norte",
+    "culturaCodigo": "CAFE_ARABICA",
+    "mesInicio": 1,
+    "mesFim": 3,
+    "cicloMedioDias": 540,
+    "observacoes": "Janela típica de plantio em Rondônia; a redução de chuva no fim do período pode exigir irrigação de estabelecimento. Primeira safra comercial por volta de 18 meses. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "MILHO",
+    "mesInicio": 2,
+    "mesFim": 4,
+    "cicloMedioDias": 110,
+    "observacoes": "Safra verão dependente do início das chuvas, comum no Maranhão, Bahia e Pernambuco; no semiárido usar cultivares precoces. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento Agrícola de Risco Climático (ZARC)/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "MILHO_SAFRINHA",
+    "mesInicio": 8,
+    "mesFim": 10,
+    "cicloMedioDias": 95,
+    "observacoes": "Rótulo de safrinha: viável apenas com irrigação ou em áreas de umidade residual no Agreste e Vale do São Francisco; verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "SOJA",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 110,
+    "observacoes": "Janela do MATOPIBA (Maranhão e oeste da Bahia), com semeadura no início das chuvas; atenção ao veranico no enchimento de grãos. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "FEIJAO",
+    "mesInicio": 2,
+    "mesFim": 4,
+    "cicloMedioDias": 80,
+    "observacoes": "Feijão de sequeiro no início das chuvas; no Vale do São Francisco e no Agreste irrigado é possível cultivar fora dessa janela. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "ALGODAO",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 150,
+    "observacoes": "Semeadura no início das chuvas, com colheita entre março e julho; no semiárido dependerá de irrigação suplementar. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "CANA_DE_ACUCAR",
+    "mesInicio": 8,
+    "mesFim": 10,
+    "cicloMedioDias": 420,
+    "observacoes": "Plantio no fim das chuvas em Zona da Mata e Agreste, com colheita aos 12 a 14 meses; manejo de água é decisivo na implantação. Verificar zoneamento oficial e orientação do engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "CAFE_ARABICA",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 540,
+    "observacoes": "Plantio no início das chuvas na Chapada Diamantina e no Planalto da Bahia; sombreamento e irrigação ajudam no estabelecimento. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "BANANA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 540,
+    "observacoes": "Plantio no fim das chuvas em áreas úmidas do litoral e do Vale do São Francisco, com irrigação no semiárido; primeira colheita em 15 a 18 meses. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "MANDIOCA",
+    "mesInicio": 8,
+    "mesFim": 10,
+    "cicloMedioDias": 300,
+    "observacoes": "Cultura de sequeiro plantada no fim das chuvas, tolerante à seca após o estabelecimento; ciclo de 8 a 12 meses conforme a cultivar. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "ARROZ",
+    "mesInicio": 1,
+    "mesFim": 3,
+    "cicloMedioDias": 110,
+    "observacoes": "Arroz de sequeiro no Maranhão e na Bahia semeado no auge das chuvas; em várzeas irrigadas do vale do São Francisco a janela pode ser ampliada. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "TOMATE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 85,
+    "observacoes": "Janela menos chuvosa para tomate rasteiro e tutorado, com irrigação e monitoramento de pragas; no Vale do São Francisco o cultivo é irrigado o ano todo. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Nordeste",
+    "culturaCodigo": "ALFACE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 40,
+    "observacoes": "Cultivo de hortaliças no período mais ameno e seco; no semiárido usar irrigação e cultivares tolerantes ao calor. Confirmar a janela no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "SOJA",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 115,
+    "observacoes": "Janela principal da safra verão em Mato Grosso, Goiás e Mato Grosso do Sul; o plantio antecipado reduz risco de veranico na fase reprodutiva. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento Agrícola de Risco Climático (ZARC)/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "MILHO",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 120,
+    "observacoes": "Milho safra verão semeado com o início das chuvas, frequentemente em rotação com soja; atenção ao déficit hídrico no enchimento de grãos. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "MILHO_SAFRINHA",
+    "mesInicio": 2,
+    "mesFim": 3,
+    "cicloMedioDias": 95,
+    "observacoes": "Rótulo de safrinha: semeadura após a colheita da soja, dependente de umidade residual e de cultivares precoces; o atraso aumenta o risco de geada e seca. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "ALGODAO",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 150,
+    "observacoes": "Semeadura no início das chuvas, com colheita mecânica entre abril e julho; manejo de pragas e desfolhante define o sucesso. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "TRIGO",
+    "mesInicio": 5,
+    "mesFim": 6,
+    "cicloMedioDias": 105,
+    "observacoes": "Trigo de sequeiro plantado após a safrinha, no fim do período chuvoso; risco de geada na fase de enchimento de grãos exige acompanhamento. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "FEIJAO",
+    "mesInicio": 2,
+    "mesFim": 3,
+    "cicloMedioDias": 85,
+    "observacoes": "Feijão de safrinha após a soja ou o milho verão; segunda janela de safra verão ocorre em setembro-outubro. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "ARROZ",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 115,
+    "observacoes": "Arroz de terras altas semeado no início das chuvas, com colheita no fim do verão; em áreas de várzea irrigada a janela é distinta. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "CANA_DE_ACUCAR",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 420,
+    "observacoes": "Plantio no fim da seca/início das chuvas em Goiás e Mato Grosso do Sul, com colheita após 12 a 14 meses; controlar a umidade no sulco de plantio. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "MANDIOCA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 300,
+    "observacoes": "Plantio no início das chuvas para colheita no ano seguinte; cultivares de mesa colhem antes e as industriais por volta de 10 a 12 meses. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "TOMATE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 90,
+    "observacoes": "Tomate tutorado e rasteiro no período seco, com irrigação e monitoramento de murcha e pragas; a umidade elevada favorece doenças foliares. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "ALFACE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 45,
+    "observacoes": "Hortaliça de clima ameno cultivada no inverno seco, com irrigação frequente e sombreamento parcial. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Centro-Oeste",
+    "culturaCodigo": "BANANA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 540,
+    "observacoes": "Plantio no início das chuvas em pomares irrigados do Oeste baiano e de Goiás; proteção contra ventos e primeira colheita em cerca de 18 meses. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "CAFE_ARABICA",
+    "mesInicio": 11,
+    "mesFim": 12,
+    "cicloMedioDias": 540,
+    "observacoes": "Plantio no início das chuvas em São Paulo, Minas Gerais e Espírito Santo; mudas com sombreamento e irrigação de estabelecimento reduzem perdas. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento Agrícola de Risco Climático (ZARC)/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "SOJA",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 120,
+    "observacoes": "Safra verão com semeadura no início das chuvas, principalmente em Minas Gerais e São Paulo; atenção à ocorrência de veranico em janeiro e fevereiro. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "MILHO",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 120,
+    "observacoes": "Milho verão semeado no início das chuvas, comum em Minas Gerais e no interior de São Paulo; calibrar a adubação conforme a análise de solo. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "MILHO_SAFRINHA",
+    "mesInicio": 2,
+    "mesFim": 3,
+    "cicloMedioDias": 100,
+    "observacoes": "Rótulo de safrinha: plantio após a soja verão, dependente da umidade residual do solo e de híbridos precoces; risco de estiagem e geada no fim do ciclo. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "TRIGO",
+    "mesInicio": 5,
+    "mesFim": 6,
+    "cicloMedioDias": 110,
+    "observacoes": "Trigo de inverno no interior de São Paulo e no Triângulo Mineiro, semeado no fim das chuvas; monitorar geadas e ferrugem na fase de grãos. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "FEIJAO",
+    "mesInicio": 9,
+    "mesFim": 10,
+    "cicloMedioDias": 85,
+    "observacoes": "Feijão da safra verão no início das chuvas; em áreas de irrigação e após soja precoce é possível a safrinha de fevereiro a março. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "CANA_DE_ACUCAR",
+    "mesInicio": 9,
+    "mesFim": 10,
+    "cicloMedioDias": 420,
+    "observacoes": "Plantio de cana-safra em São Paulo e no Espírito Santo no fim do inverno, com colheita após 12 a 14 meses; observar a umidade do solo no sulco. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "BATATA",
+    "mesInicio": 5,
+    "mesFim": 7,
+    "cicloMedioDias": 90,
+    "observacoes": "Batata de inverno em São Paulo e Minas Gerais, com temperaturas amenas e irrigação por aspersão; manejo de migração e doenças foliares é essencial. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "TOMATE",
+    "mesInicio": 5,
+    "mesFim": 8,
+    "cicloMedioDias": 95,
+    "observacoes": "Tomate rasteiro e tutorado no período seco e ameno do ano, com irrigação e controle preventivo de doenças; evite o excesso de umidade foliar. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "ALFACE",
+    "mesInicio": 4,
+    "mesFim": 7,
+    "cicloMedioDias": 45,
+    "observacoes": "Hortaliça de clima frio cultivada no outono-inverno no cinturão verde de São Paulo e em Minas Gerais; verificar a janela no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "BANANA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 540,
+    "observacoes": "Plantio no início das chuvas no Vale do Ribeira e no norte do Espírito Santo; mudas bananais sensíveis ao frio e à seca, primeira colheita em 15 a 18 meses. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sudeste",
+    "culturaCodigo": "MANDIOCA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 300,
+    "observacoes": "Mandioca plantada no início das chuvas no interior de São Paulo, com colheita aos 8 a 12 meses; atenção à podridão de raiz em solos mal drenados. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "SOJA",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 125,
+    "observacoes": "Safra verão no Paraná, Santa Catarina e Rio Grande do Sul; semeadura no início das chuvas e cultivares com resistência à ferrugem. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento Agrícola de Risco Climático (ZARC)/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "MILHO",
+    "mesInicio": 10,
+    "mesFim": 12,
+    "cicloMedioDias": 125,
+    "observacoes": "Milho verão semeado na primavera, com colheita no outono; atenção ao frio no enchimento de grãos e ao manejo de enfezamento. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "MILHO_SAFRINHA",
+    "mesInicio": 2,
+    "mesFim": 3,
+    "cicloMedioDias": 100,
+    "observacoes": "Rótulo de safrinha: no Sul é mais comum o milho de verão seguido de trigo ou pastagem; se semeado nessa janela, usar híbridos precoces e avaliar risco de geada. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "TRIGO",
+    "mesInicio": 5,
+    "mesFim": 6,
+    "cicloMedioDias": 115,
+    "observacoes": "Trigo de inverno no Rio Grande do Sul e no Paraná, semeado no outono; monitorar geadas, manchas foliares e a umidade na colheita. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "FEIJAO",
+    "mesInicio": 9,
+    "mesFim": 10,
+    "cicloMedioDias": 90,
+    "observacoes": "Feijão da safra verão na primavera; em Santa Catarina e no Rio Grande do Sul também há janela de safrinha após o trigo, conforme a umidade e a temperatura. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "ARROZ",
+    "mesInicio": 10,
+    "mesFim": 11,
+    "cicloMedioDias": 130,
+    "observacoes": "Arroz irrigado do Rio Grande do Sul e de Santa Catarina, semeado na primavera; manejo da lâmina de água e controle de frio na floração são decisivos. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "BATATA",
+    "mesInicio": 7,
+    "mesFim": 8,
+    "cicloMedioDias": 95,
+    "observacoes": "Batata de inverno-primavera no Paraná e no Rio Grande do Sul, em solos bem drenados e com irrigação controlada; atenção à requeima em períodos úmidos. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "TOMATE",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 95,
+    "observacoes": "Tomate tutorado em campo e em estufa no Sul, com plantio na primavera; monitorar umidade e doenças foliares, especialmente no outono. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "ALFACE",
+    "mesInicio": 4,
+    "mesFim": 7,
+    "cicloMedioDias": 45,
+    "observacoes": "Hortaliça típica de outono-inverno no Sul, com temperaturas amenas; no verão usar sombreamento e cultivars tolerantes ao calor. Verificar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "MANDIOCA",
+    "mesInicio": 9,
+    "mesFim": 10,
+    "cicloMedioDias": 300,
+    "observacoes": "Mandioca no oeste do Paraná e no noroeste do Rio Grande do Sul, plantada na primavera; ciclo de 10 a 12 meses para indústria, mais curto para mesa. Consultar o zoneamento oficial e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "BANANA",
+    "mesInicio": 9,
+    "mesFim": 11,
+    "cicloMedioDias": 540,
+    "observacoes": "Banana no litoral de Santa Catarina e do Paraná, plantada na primavera; proteger contra geadas e ventos frios, com primeira colheita por volta de 18 meses. Confirmar no zoneamento oficial e com o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  },
+  {
+    "regiao": "Sul",
+    "culturaCodigo": "CAFE_ARABICA",
+    "mesInicio": 9,
+    "mesFim": 10,
+    "cicloMedioDias": 540,
+    "observacoes": "Cultivo restrito ao norte do Paraná, com plantio na primavera; selecionar cultivares resistentes à ferrugem e locais livres de geada. Consultar o zoneamento oficial da safra e o engenheiro agrônomo.",
+    "fonte": "Zoneamento agrícola/EMBRAPA — janelas médias orientativas"
+  }
+]

@@ -1,0 +1,11 @@
+build/
+.gradle/
+.idea/
+.git/
+docs/
+esp32/
+*.log
+.env
+.env.*
+!.env.example
+*.md

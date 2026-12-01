@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GreenDay | Culturas</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+
+<main class="container">
+    <section class="page-hero compact-hero">
+        <div>
+            <span class="eyebrow-page">PLANEJAMENTO AGRÍCOLA</span>
+            <h1>🌱 Culturas</h1>
+            <p>Escolha uma cultura do catálogo, pesquise pelas opções disponíveis e consulte as especificações técnicas sem precisar preencher informações que o GreenDay já conhece.</p>
+        </div>
+        <button id="btn-nova-cultura" class="btn-primary">＋ Adicionar cultivo</button>
+    </section>
+
+    <div class="context-bar" id="context-cultura">🏡 Carregando propriedade...</div>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">DISTRIBUIÇÃO DE ÁREA</span><h2>Área ocupada por cultivo</h2>
+                <small id="grafico-culturas-legenda" class="chart-caption">Carregando cultivos...</small></div>
+        </div>
+        <div class="css-chart" id="grafico-culturas"></div>
+    </section>
+
+    <div class="tabela-container">
+        <table id="tabela-culturas">
+            <thead>
+            <tr>
+                <th>Cultivo</th>
+                <th>Variedade</th>
+                <th>Plantio</th>
+                <th>Colheita estimada</th>
+                <th>Área (ha)</th>
+                <th>Ações</th>
+            </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</main>
+
+<div id="modal-cultura" class="modal-backdrop hidden">
+    <div class="modal-card modal-large">
+        <div class="modal-head">
+            <div>
+                <span class="eyebrow-page">CULTIVO DA FAZENDA</span>
+                <h2 id="cultura-modal-titulo">Adicionar cultivo</h2>
+            </div>
+            <button type="button" class="modal-close" data-close="modal-cultura">×</button>
+        </div>
+
+        <form id="form-cultura">
+            <input type="hidden" id="cultura-id">
+
+            <div class="form-section">
+                <h3>1. Encontre a cultura</h3>
+
+                <div class="catalogo-mode">
+                    <label>
+                        <input type="radio" name="modo-catalogo" value="regional" checked>
+                        Recomendações para esta UF
+                    </label>
+                    <label>
+                        <input type="radio" name="modo-catalogo" value="all">
+                        Mostrar todo o catálogo
+                    </label>
+                </div>
+
+                <div class="catalogo-toolbar">
+                    <div class="field-full">
+                        <label for="busca-catalogo-cultura">Pesquisar cultura</label>
+                        <input id="busca-catalogo-cultura" type="search" placeholder="Ex.: milho, café, soja, banana..." autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="filtro-catalogo-categoria">Categoria</label>
+                        <select id="filtro-catalogo-categoria">
+                            <option value="">Todas as categorias</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="cultura-pesquisa-ia" class="form-help hidden">
+                    <strong>✨ Pesquisa com IA</strong>
+                </div>
+
+                <div class="catalogo-count-row">
+                    <small id="catalogo-regional-info" class="location-help">Carregando catálogo...</small>
+                    <span id="catalogo-contador" class="catalogo-count">0 culturas</span>
+                </div>
+
+
+                <div class="form-grid">
+                    <div class="field-full">
+                        <label for="cultura-catalogo">Cultivo <b>*</b></label>
+                        <select id="cultura-catalogo" required>
+                            <option value="">Carregando catálogo...</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="cultura-variedade">Variedade <small>opcional</small></label>
+                        <input id="cultura-variedade" maxlength="120" placeholder="Ex.: cultivar utilizada">
+                    </div>
+                    <div>
+                        <label for="cultura-area">Área ocupada (ha) <small>opcional</small></label>
+                        <input id="cultura-area" type="number" min="0" step="0.01" placeholder="Ex.: 5,5">
+                    </div>
+                    <div>
+                        <label for="cultura-plantio">Data do plantio <small>opcional</small></label>
+                        <input id="cultura-plantio" type="date">
+                    </div>
+                </div>
+            </div>
+
+            <div id="cultura-info" class="culture-info hidden">
+                <h3>Selecione um cultivo</h3>
+                <p>As especificações técnicas de referência aparecerão aqui.</p>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-secondary" data-close="modal-cultura">Cancelar</button>
+                <button type="submit" class="btn-primary">Salvar cultivo 🌱</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="modal-especificacoes-cultura" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card modal-large">
+        <div class="modal-head">
+            <div>
+                <span class="eyebrow-page">FICHA DO CULTIVO</span>
+                <h2>Especificações</h2>
+            </div>
+            <button type="button" class="modal-close" data-close="modal-especificacoes-cultura">×</button>
+        </div>
+        <div id="especificacoes-cultura-corpo"></div>
+        <div class="modal-actions">
+            <button type="button" class="btn-secondary" data-close="modal-especificacoes-cultura">Fechar</button>
+        </div>
+    </div>
+</div>
+
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/culturas.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script>
+</body>
+</html>
+
+

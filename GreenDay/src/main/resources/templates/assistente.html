@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GreenDay - Assistente IA</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+    <link rel="stylesheet" th:href="@{/css/assistente.css?v=3}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container dashboard-main">
+    <section class="dashboard-welcome">
+        <div>
+            <span class="section-kicker">INTELIGÊNCIA ARTIFICIAL • AGRICULTURA</span>
+            <h1>Assistente IA 🌱</h1>
+            <p>Tire dúvidas e peça cálculos de gasto de água, melhores horários de irrigação e previsão de colheita. O assistente usa os dados cadastrados da sua fazenda, cria alertas quando há risco e avisa sobre problemas de conexão dos ESP32.</p>
+            <p class="ia-contexto" id="ia-contexto">Carregando contexto da fazenda...</p>
+        </div>
+    </section>
+
+    <section class="dashboard-panel ia-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">CONVERSA</span><h2>Pergunte ao assistente agrícola</h2></div>
+            <button type="button" class="ia-limpar" id="ia-limpar">Limpar conversa</button>
+        </div>
+
+        <div class="ia-chat" id="ia-chat" aria-live="polite">
+            <div class="ia-mensagem ia-mensagem-modelo">
+                <div class="ia-avatar">🌿</div>
+                <div class="ia-balao">
+                    <p>Olá! Sou o assistente agrícola do GreenDay. Posso ajudar com plantio, adubação, irrigação,
+                        pragas, doenças, clima e colheita, usando também os dados da sua fazenda cadastrada no sistema.
+                        O que você quer saber?</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ia-sugestoes" id="ia-sugestoes">
+            <button type="button" class="ia-sugestao">Quanto de água vou gastar com as culturas da minha fazenda?</button>
+            <button type="button" class="ia-sugestao">Qual o melhor horário para irrigar agora?</button>
+            <button type="button" class="ia-sugestao">Quando devo colher cada cultura plantada?</button>
+            <button type="button" class="ia-sugestao">Meus ESP32 estão com boa conexão?</button>
+            <button type="button" class="ia-sugestao">Quais dados faltam cadastrar para melhorar as previsões?</button>
+            <button type="button" class="ia-sugestao">Lembre-se: meu solo é argiloso</button>
+        </div>
+
+        <form class="ia-form" id="ia-form">
+            <textarea id="ia-pergunta" rows="1" maxlength="2000"
+                      placeholder="Escreva sua dúvida sobre agricultura..."
+                      aria-label="Pergunta para o assistente"></textarea>
+            <button type="submit" class="btn-primary ia-enviar" id="ia-enviar">Perguntar ➤</button>
+        </form>
+        <small class="ia-aviso">As respostas são geradas por IA e podem conter erros. Em decisões críticas, confirme
+            com um engenheiro agrônomo.</small>
+    </section>
+
+    <section class="dashboard-panel ia-panel ia-memorias-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">APRENDIZADO</span><h2>O que o assistente lembra</h2></div>
+        </div>
+        <form class="ia-memoria-form" id="ia-memoria-form">
+            <input id="ia-memoria-input" type="text" maxlength="500"
+                   placeholder="Ex.: meu solo é argiloso e uso irrigação por gotejamento"
+                   aria-label="Nova memória para o assistente">
+            <button type="submit" class="btn-primary">Lembrar ➤</button>
+        </form>
+        <div class="ia-memorias-lista" id="ia-memorias-lista"></div>
+        <small class="ia-aviso">Você também pode digitar “Lembre-se: ...” no chat ou avaliar as respostas com 👍/👎.</small>
+    </section>
+
+    <section class="dashboard-panel ia-panel ia-memorias-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">SUGESTÕES PROATIVAS</span><h2>O que a IA sugere para sua fazenda</h2></div>
+            <button type="button" class="btn-secondary" id="ia-sugestoes-gerar">✨ Gerar agora</button>
+        </div>
+        <div class="ia-memorias-lista" id="ia-sugestoes-lista"></div>
+        <small class="ia-aviso">A IA cruza culturas, histórico, sensores e clima. Ela também gera sugestões automaticamente uma vez por dia.</small>
+    </section>
+</main>
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/assistente.js}"></script>
+<script th:src="@{/js/ia-sugestoes.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script>
+</body>
+</html>

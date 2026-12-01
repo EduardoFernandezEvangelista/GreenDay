@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GreenDay | Propriedades</title><link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container page-propriedades">
+  <section class="page-hero">
+    <div><span class="eyebrow-page">GESTÃO AGRÍCOLA</span><h1>Minhas propriedades</h1>
+    <p>Cadastre suas fazendas, escolha a que deseja acompanhar e entre no dashboard específico dela. Todas as outras áreas do sistema trabalham a partir da propriedade escolhida.</p></div>
+    <button id="btn-nova-propriedade" class="btn-primary">＋ Cadastrar propriedade</button>
+  </section>
+  <section class="property-stats">
+    <div class="mini-stat"><span>🏡</span><div><b id="stat-total">0</b><small>Propriedades</small></div></div>
+    <div class="mini-stat"><span>🌱</span><div><b id="stat-area">0 ha</b><small>Área cadastrada</small></div></div>
+    <div class="mini-stat"><span>📍</span><div><b id="stat-cidades">0</b><small>Localidades</small></div></div>
+  </section>
+  <section class="toolbar">
+    <div class="search-box"><span>⌕</span><input id="busca-propriedade" placeholder="Buscar por nome, cidade ou estado..."></div>
+    <span id="contador-propriedades" class="counter"></span>
+  </section>
+  <div id="loading-propriedades" class="loading-inline"><span></span> Carregando suas propriedades...</div>
+  <div id="lista-propriedades" class="property-grid"></div>
+  <div id="vazio-propriedades" class="empty-state hidden">
+    <div class="empty-icon">🌿</div><h2>Seu campo começa aqui</h2>
+    <p>Você ainda não cadastrou nenhuma propriedade. Cadastre sua primeira fazenda para criar o contexto de gestão do GreenDay.</p>
+    <button id="btn-primeira-propriedade">Cadastrar minha primeira propriedade</button>
+  </div>
+</main>
+
+<div id="modal-propriedade" class="modal-backdrop hidden" aria-hidden="true">
+ <div class="modal-card modal-large">
+  <div class="modal-head"><div><span class="eyebrow-page" id="modal-tipo">NOVA PROPRIEDADE</span><h2 id="modal-titulo">Cadastrar propriedade</h2></div><button class="modal-close" type="button" data-close="modal-propriedade">×</button></div>
+  <p class="modal-description">Informe o mínimo necessário. O CEP preenche o endereço e ajuda o GreenDay a localizar a fazenda para o clima e as recomendações regionais.</p>
+
+  <div class="location-quick-action">
+    <div>
+      <span class="location-quick-icon">📍</span>
+      <div>
+        <strong>Preencher pela minha localização atual</strong>
+        <span>Use o GPS do dispositivo para localizar a fazenda automaticamente e completar os dados disponíveis.</span>
+      </div>
+    </div>
+    <button type="button" class="btn-location location-quick-button" id="btn-usar-localizacao">📍 Usar localização atual</button>
+  </div>
+
+  <form id="form-propriedade">
+   <input type="hidden" id="propriedade-id">
+   <div class="form-section"><h3>Informações principais</h3>
+    <p class="location-form-note">Digite o CEP para o GreenDay identificar automaticamente <strong>estado, UF, região, cidade, bairro e endereço</strong>. O mesmo dado também é usado para localizar a fazenda e alimentar o módulo de clima.</p>
+    <div class="form-grid">
+      <div class="field-full"><label for="prop-nome">Nome da propriedade <b>*</b></label><input id="prop-nome" required maxlength="120" placeholder="Ex.: Fazenda Boa Esperança"></div>
+      <div><label for="prop-area">Área (hectares)</label><input id="prop-area" type="number" min="0" step="0.01" placeholder="Ex.: 25,5"></div>
+      <div><label for="prop-cep">CEP <b>*</b></label><input id="prop-cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code" required></div>
+      <div><label for="prop-estado">Estado</label><input id="prop-estado" maxlength="60" placeholder="Preenchido pelo CEP" readonly></div>
+      <div><label for="prop-uf">UF</label><input id="prop-uf" maxlength="2" placeholder="UF" readonly></div>
+      <div><label for="prop-regiao">Região</label><input id="prop-regiao" maxlength="30" placeholder="Preenchida pelo CEP" readonly></div>
+      <div><label for="prop-cidade">Cidade</label><input id="prop-cidade" maxlength="80" placeholder="Preenchida pelo CEP" readonly></div>
+      <div><label for="prop-bairro">Bairro</label><input id="prop-bairro" maxlength="100" placeholder="Preenchido pelo CEP" readonly></div>
+      <div class="field-full"><label for="prop-endereco">Logradouro / endereço</label><input id="prop-endereco" maxlength="180" placeholder="Preenchido pelo CEP" readonly></div>
+      <div class="field-full"><label for="prop-complemento">Complemento <small>quando disponível</small></label><input id="prop-complemento" maxlength="180" placeholder="Ex.: lado ímpar, bloco, sala" readonly></div>
+      <input type="hidden" id="prop-ibge">
+      <input type="hidden" id="prop-ddd">
+      <div class="field-full"><label for="prop-descricao">Descrição</label><textarea id="prop-descricao" maxlength="500" placeholder="Conte um pouco sobre a propriedade, produção ou objetivos..."></textarea></div>
+    </div>
+   </div>
+   <details class="coordinates" id="coordinates-box">
+    <summary>🗺️ Localização geográfica</summary>
+    <div class="location-intro">
+      <div><b>📍 Coordenadas geográficas</b><span>As coordenadas são usadas para o clima e para contextualizar as recomendações. Pelo CEP, o GreenDay pode obter uma posição aproximada; pelo GPS, pode registrar a posição atual do dispositivo.</span></div>
+    </div>
+    <div id="location-status" class="location-status hidden" role="status"></div>
+    <div id="location-summary" class="location-summary hidden" role="status"></div>
+    <div class="form-grid coords-grid">
+      <div><label for="prop-latitude">Latitude</label><input id="prop-latitude" type="number" step="any" min="-90" max="90" placeholder="Ex.: -23.5505"></div>
+      <div><label for="prop-longitude">Longitude</label><input id="prop-longitude" type="number" step="any" min="-180" max="180" placeholder="Ex.: -46.6333"></div>
+      <div class="field-full"><label for="prop-altitude">Altitude (metros) <small>opcional</small></label><input id="prop-altitude" type="number" step="any" placeholder="Ex.: 650"></div>
+    </div>
+    <p class="location-help">💡 O servidor usa ViaCEP para os dados postais e geocodificação para obter coordenadas aproximadas da localidade. Use a localização do dispositivo quando precisar representar a posição exata da fazenda.</p>
+   </details>
+   <div class="modal-actions"><button type="button" class="btn-secondary" data-close="modal-propriedade">Cancelar</button><button type="submit" class="btn-primary" id="btn-salvar-propriedade">Salvar propriedade 🌿</button></div>
+  </form>
+ </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script th:src="@{/js/common.js}"></script><script th:src="@{/js/propriedades.js}"></script><script th:src="@{/js/nav.js}"></script><script th:src="@{/js/app.js?v=3}"></script>
+</body></html>
+
+

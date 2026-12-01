@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenDay - Clima</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container">
+    <h1>Clima da propriedade 🌦️</h1>
+    <p class="form-help">Dados meteorológicos locais calculados a partir das coordenadas da fazenda. A umidade exibida aqui é a umidade relativa do ar medida pelo modelo meteorológico para a localização da fazenda; ela não representa a umidade do solo.</p>
+    <button id="btn-atualizar-clima">Atualizar agora</button>
+    <section id="clima-atual" class="card"></section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">EVOLUÇÃO</span><h2>Temperatura • últimas coletas</h2>
+                <small id="grafico-clima-legenda" class="chart-caption">Carregando histórico...</small></div>
+        </div>
+        <div class="css-chart" id="grafico-clima"></div>
+    </section>
+
+    <h2>Historico</h2>
+    <ul id="lista-clima-historico"></ul>
+</main>
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/clima.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script></body>
+</html>
+
+

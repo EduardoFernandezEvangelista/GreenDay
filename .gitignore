@@ -1,0 +1,175 @@
+# ============================================================
+# GreenDay - TCC
+# .gitignore para o repositório raiz
+# Estrutura: GreenDay/ (Spring Boot/Gradle)
+#            GreenDay_Flutter/ (Flutter/Dart)
+#            GreenDayIoT/ (ESP32/Arduino)
+# ============================================================
+
+# -------------------------
+# Segredos e configuracoes locais
+# -------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/secrets.h
+**/credentials.h
+**/*secret*.local.*
+**/*credential*.local.*
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# Certificados, chaves privadas e credenciais
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# -------------------------
+# Java / Spring Boot / Gradle
+# -------------------------
+.gradle/
+**/.gradle/
+**/build/
+**/out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# -------------------------
+# IntelliJ IDEA / Android Studio
+# -------------------------
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/httpRequests/
+.idea/dataSources/
+.idea/dataSources.local.xml
+
+# -------------------------
+# Flutter / Dart
+# -------------------------
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.packages
+build/
+**/build/
+coverage/
+*.freezed.dart.tmp
+*.g.dart.tmp
+.flutter-plugins-dependencies
+# Artefatos gerados de compilacao Flutter
+**/ios/Flutter/.last_build_id
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/app.*.symbols
+**/app.*.map.json
+
+# -------------------------
+# Android / Gradle local
+# -------------------------
+local.properties
+**/local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# -------------------------
+# Arduino / ESP32 / PlatformIO
+# -------------------------
+.pio/
+.platformio/
+**/.pio/
+**/.platformio/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+*.d
+*.tmp
+*.bak
+*.orig
+# Configuracoes privadas devem ficar em secrets.h/credentials.h,
+# ignorados acima. Mantenha no Git um arquivo de exemplo sem segredos.
+
+# -------------------------
+# Editores e arquivos temporarios
+# -------------------------
+.vscode/
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.log
+logs/
+**/logs/
+
+# -------------------------
+# Sistema operacional
+# -------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# -------------------------
+# Bancos locais, dumps e dados de execucao
+# -------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.dump
+*.bak.sql
+/database/
+**/database/
+
+# -------------------------
+# Flutter / Dart - artefatos gerados adicionais
+# -------------------------
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+**/.pub-cache/
+**/.pub/
+**/.packages
+**/.flutter/
+
+# -------------------------
+# Kotlin (compilacao Android)
+# -------------------------
+**/.kotlin/

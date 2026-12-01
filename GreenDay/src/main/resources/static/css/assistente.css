@@ -1,0 +1,284 @@
+.ia-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow)
+}
+.ia-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-height: 52vh;
+    min-height: 260px;
+    overflow-y: auto;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--paper, #fffefa)
+}
+.ia-mensagem {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    max-width: 85%
+}
+.ia-mensagem-usuario {
+    align-self: flex-end;
+    flex-direction: row-reverse
+}
+.ia-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #edf7df;
+    border: 1px solid var(--line);
+    font-size: 18px;
+    flex-shrink: 0
+}
+.ia-balao {
+    padding: 12px 16px;
+    border-radius: 16px;
+    background: var(--surface, #fff);
+    border: 1px solid var(--line);
+    line-height: 1.6;
+    font-size: 14.5px;
+    overflow-wrap: anywhere
+}
+.ia-mensagem-usuario .ia-balao {
+    background: linear-gradient(135deg, var(--green2), var(--green));
+    color: #fff;
+    border: none
+}
+.ia-balao p {
+    margin: 0 0 8px
+}
+.ia-balao p:last-child {
+    margin-bottom: 0
+}
+.ia-balao h4 {
+    margin: 10px 0 6px;
+    font-size: 15px
+}
+.ia-balao ul, .ia-balao ol {
+    margin: 6px 0 8px;
+    padding-left: 20px
+}
+.ia-balao li {
+    margin-bottom: 4px
+}
+.ia-balao code {
+    background: rgba(24, 75, 53, .08);
+    padding: 1px 5px;
+    border-radius: 6px;
+    font-size: 13px
+}
+.ia-erro {
+    color: #b3402e;
+    font-weight: 600
+}
+.ia-digitando {
+    display: inline-flex;
+    gap: 5px;
+    padding: 4px 2px
+}
+.ia-digitando span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green2);
+    animation: ia-pulo 1s infinite ease-in-out
+}
+.ia-digitando span:nth-child(2) {
+    animation-delay: .15s
+}
+.ia-digitando span:nth-child(3) {
+    animation-delay: .3s
+}
+@keyframes ia-pulo {
+    0%, 60%, 100% {
+        transform: translateY(0);
+        opacity: .45
+    }
+    30% {
+        transform: translateY(-5px);
+        opacity: 1
+    }
+}
+.ia-sugestoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+.ia-sugestao {
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface, #fff);
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .18s
+}
+.ia-sugestao:hover {
+    border-color: var(--green2);
+    background: #edf7df
+}
+.ia-form {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end
+}
+.ia-form textarea {
+    flex: 1;
+    resize: none;
+    padding: 13px 15px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--paper, #fffefa);
+    color: var(--ink);
+    line-height: 1.5;
+    max-height: 160px
+}
+.ia-form textarea:focus {
+    outline: 2px solid rgba(38, 122, 77, .35);
+    border-color: var(--green2)
+}
+.ia-enviar {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(16, 54, 37, .14)
+}
+.ia-enviar:disabled {
+    opacity: .6;
+    cursor: wait
+}
+.ia-limpar {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 10px;
+    padding: 7px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer
+}
+.ia-limpar:hover {
+    color: var(--green);
+    border-color: var(--green2)
+}
+.ia-aviso {
+    color: var(--muted);
+    font-size: 12px
+}
+.ia-contexto {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px
+}
+.ia-feedback {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px
+}
+.ia-feedback button {
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 16px;
+    cursor: pointer;
+    padding: 4px 8px;
+    font-size: 13px
+}
+.ia-feedback button:hover:not(:disabled) {
+    border-color: var(--green);
+    background: #f2f9ee
+}
+.ia-feedback button:disabled {
+    opacity: .5;
+    cursor: default
+}
+.ia-feedback-ok {
+    color: var(--green);
+    font-size: 11.5px;
+    font-weight: 600
+}
+.ia-memorias-panel {
+    margin-top: 18px
+}
+.ia-memoria-form {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap
+}
+.ia-memoria-form input {
+    flex: 1;
+    min-width: 220px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 13px;
+    outline: none
+}
+.ia-memoria-form input:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(37, 109, 61, .12)
+}
+.ia-memorias-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+    max-height: 220px;
+    overflow-y: auto
+}
+.ia-memoria-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: space-between;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    background: var(--paper, #fffefa);
+    font-size: 13px
+}
+.ia-memoria-item span {
+    overflow-wrap: anywhere
+}
+.ia-memoria-item button {
+    border: none;
+    background: transparent;
+    color: #a33;
+    cursor: pointer;
+    font-size: 13px
+}
+.ia-memoria-vazia {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0
+}
+.ia-alertas {
+    margin-top: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #fff0df;
+    color: #87522b;
+    font-size: 13px
+}
+@media (max-width: 720px) {
+    .ia-mensagem {
+        max-width: 96%
+    }
+    .ia-chat {
+        max-height: 48vh
+    }
+}

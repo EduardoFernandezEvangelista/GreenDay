@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenDay - Alertas</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container dashboard-main">
+    <section class="dashboard-welcome">
+        <div>
+            <span class="section-kicker">MONITORAMENTO • FAZENDA ATIVA</span>
+            <h1>Alertas ⚠️</h1>
+            <p>Ocorrências detectadas pelos sensores e pelas regras da fazenda nos últimos dias.</p>
+        </div>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">SEVERIDADE</span><h2>Alertas por nível • últimos 7 dias</h2>
+                <small id="grafico-alertas-legenda" class="chart-caption">Carregando alertas...</small></div>
+        </div>
+        <div class="css-chart" id="grafico-alertas"></div>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">OCORRÊNCIAS</span><h2>Todos os alertas</h2></div>
+        </div>
+        <ul id="lista-alertas-completa"></ul>
+    </section>
+</main>
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/alertas.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script></body>
+</html>
+
+

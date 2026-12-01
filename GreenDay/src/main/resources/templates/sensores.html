@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GreenDay | Monitoramento IoT</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+
+<main class="container">
+    <section class="page-hero compact-hero">
+        <div>
+            <span class="eyebrow-page">MONITORAMENTO IOT</span>
+            <h1>📡 Sensores e dispositivos</h1>
+            <p>O GreenDay consulta diretamente o ESP32 pela rede local e registra automaticamente as leituras dos sensores.</p>
+        </div>
+        <button id="btn-novo-esp32" class="btn-primary" type="button">＋ Adicionar ESP32</button>
+    </section>
+
+    <div class="context-bar" id="context-sensor">🏡 Carregando propriedade...</div>
+
+    <section class="iot-info-strip">
+        <div>
+            <strong>ESP32 → GreenDay → MySQL</strong>
+            <span>As leituras são coletadas automaticamente a cada cinco segundos. Não é necessário cadastrar cada sensor físico.</span>
+        </div>
+        <span class="iot-status-pill" id="iot-status">Aguardando dispositivos</span>
+    </section>
+
+    <section class="dashboard-panel iot-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">DISPOSITIVOS CONECTADOS</span><h2>Monitoramento em tempo real</h2></div>
+            <span id="contador-dispositivos" class="counter">0 dispositivos</span>
+        </div>
+        <div id="lista-dispositivos" class="cards-grid"></div>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div><span class="section-kicker">SENSORES DETECTADOS</span><h2>Leituras e histórico</h2></div>
+            <span id="contador-sensores-iot" class="counter">0 sensores</span>
+        </div>
+        <div id="lista-sensores-iot" class="cards-grid"></div>
+    </section>
+</main>
+
+<div id="modal-esp32" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card">
+        <div class="modal-head">
+            <div><span class="eyebrow-page">DISPOSITIVO IOT</span><h2 id="modal-esp32-titulo">Adicionar ESP32</h2></div>
+            <button class="modal-close" type="button" data-close="modal-esp32" aria-label="Fechar">×</button>
+        </div>
+        <p class="modal-description">Clique em “Procurar na rede” para o GreenDay localizar o ESP32 automaticamente, ou digite o IP exibido no OLED/monitor serial. Tudo no mesmo Wi-Fi.</p>
+        <form id="form-esp32">
+            <div class="form-grid">
+                <div class="field-full">
+                    <label for="esp32-apelido">Nome do dispositivo <b>*</b></label>
+                    <input id="esp32-apelido" maxlength="100" required placeholder="Ex.: ESP32 Estufa 01">
+                </div>
+                <div>
+                    <label for="esp32-codigo">Código do GreenDay <b>*</b></label>
+                    <input id="esp32-codigo" maxlength="80" required placeholder="Ex.: ESTUFA-01">
+                </div>
+                <div>
+                    <label for="esp32-ip">Endereço IP <b>*</b></label>
+                    <input id="esp32-ip" maxlength="45" required inputmode="decimal" placeholder="Ex.: 192.168.1.50">
+                </div>
+                <div class="field-full">
+                    <button type="button" class="btn-secondary" id="btn-procurar-esp32">🔍 Procurar ESP32 na rede</button>
+                    <select id="esp32-descobertos" class="hidden"></select>
+                </div>
+            </div>
+            <div class="iot-flow-box">
+                <span>Integração direta</span>
+                <b>Sensores físicos → ESP32 → GreenDay</b>
+                <small>Os sensores de temperatura, umidade do ar e umidade do solo são reconhecidos automaticamente.</small>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-secondary" data-close="modal-esp32">Cancelar</button>
+                <button type="submit" class="btn-primary">Salvar dispositivo 📡</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="modal-grafico-sensor" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card modal-large">
+        <div class="modal-head">
+            <div><span class="eyebrow-page">HISTÓRICO DO SENSOR</span><h2 id="titulo-grafico-sensor">Leituras</h2></div>
+            <button class="modal-close" type="button" data-close="modal-grafico-sensor" aria-label="Fechar">×</button>
+        </div>
+        <div id="conteudo-grafico-sensor" class="iot-chart-container">Selecione um sensor para consultar o histórico.</div>
+    </div>
+</div>
+
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/sensores.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script>
+</body>
+</html>
+
+

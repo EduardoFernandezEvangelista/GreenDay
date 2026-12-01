@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<body>
+<nav th:fragment="nav" class="navbar">
+    <div class="sidebar-top">
+        <a href="/propriedades" class="brand">
+            <img th:src="@{/images/logo-green-day.png}" alt="GreenDay">
+            <span>
+                <b>GREEN</b>
+                <b>DAY</b>
+            </span>
+        </a>
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Recolher menu">☰</button>
+    </div>
+
+    <div class="sidebar-status">
+        <span class="pulse-dot"></span>
+        <span>Sistema conectado</span>
+    </div>
+
+    <!--
+        Este bloco mostra explicitamente o contexto da fazenda atual.
+        Ele permanece oculto na tela de propriedades porque, nessa etapa do fluxo,
+        nenhuma fazenda foi escolhida para operação.
+    -->
+    <div class="sidebar-property-context hidden" id="sidebar-property-context">
+        <span class="sidebar-property-icon">🏡</span>
+        <div class="sidebar-property-info">
+            <small>FAZENDA ATIVA</small>
+            <strong id="sidebar-property-name">Carregando...</strong>
+        </div>
+        <a href="/propriedades" class="sidebar-property-switch" title="Trocar fazenda">↻</a>
+    </div>
+
+    <div class="sidebar-label">GESTÃO AGRÍCOLA</div>
+
+    <div class="nav-menu">
+        <!-- Área global: continua disponível para selecionar, cadastrar e administrar propriedades. -->
+        <a href="/propriedades" data-nav="propriedades">
+            <i>⌖</i>
+            <span>Propriedades</span>
+        </a>
+
+        <!--
+            As opções abaixo pertencem ao contexto de UMA fazenda.
+            O nav.js só as exibe quando a URL atual contém propriedadeId.
+            Além da proteção visual, as rotas também são validadas no backend.
+        -->
+        <a href="/dashboard" data-nav="dashboard" data-farm-feature>
+            <i>⌂</i>
+            <span>Dashboard</span>
+        </a>
+        <a href="/culturas" data-nav="culturas" data-farm-feature>
+            <i>✿</i>
+            <span>Culturas</span>
+        </a>
+        <a href="/sensores" data-nav="sensores" data-farm-feature>
+            <i>◉</i>
+            <span>Dispositivos IoT</span>
+        </a>
+        <a href="/clima" data-nav="clima" data-farm-feature>
+            <i>☀</i>
+            <span>Clima</span>
+        </a>
+        <a href="/alertas" data-nav="alertas" data-farm-feature>
+            <i>⚠</i>
+            <span>Alertas</span>
+        </a>
+        <a href="/irrigacao" data-nav="irrigacao" data-farm-feature>
+            <i>≋</i>
+            <span>Irrigação</span>
+        </a>
+        <a href="/relatorios" data-nav="relatorios" data-farm-feature>
+            <i>▥</i>
+            <span>Relatórios</span>
+        </a>
+
+        <!-- Área global: o assistente responde dúvidas gerais de agricultura, sem depender de fazenda. -->
+        <a href="/assistente" data-nav="assistente" data-global-feature>
+            <i>✦</i>
+            <span>Assistente IA</span>
+        </a>
+
+        <!-- O link só aparece para ADMIN. A autorização real também é aplicada no backend. -->
+        <a href="/usuarios" data-nav="usuarios" data-global-feature sec:authorize="hasRole('ADMIN')">
+            <i>♙</i>
+            <span>Usuários</span>
+        </a>
+    </div>
+
+    <div class="sidebar-bottom">
+        <div class="palette-picker">
+            <button type="button" class="palette-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Abrir paletas de cores">
+                <span class="palette-toggle-icon">◐</span>
+                <span class="palette-toggle-text">Paletas</span>
+            </button>
+            <div class="palette-panel" role="menu" aria-label="Paletas de cores">
+                <div class="palette-panel-head">
+                    <strong>Tema do site</strong>
+                    <span>Escolha uma paleta</span>
+                </div>
+                <div class="palette-options">
+                    <button type="button" class="palette-option" data-palette="claro" aria-pressed="false">
+                        <span class="palette-swatch swatch-claro"></span>
+                        <span class="palette-name">Claro</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                    <button type="button" class="palette-option" data-palette="esmeralda" aria-pressed="false">
+                        <span class="palette-swatch swatch-esmeralda"></span>
+                        <span class="palette-name">Esmeralda</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                    <button type="button" class="palette-option" data-palette="oceano" aria-pressed="false">
+                        <span class="palette-swatch swatch-oceano"></span>
+                        <span class="palette-name">Mata</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                    <button type="button" class="palette-option" data-palette="terra" aria-pressed="false">
+                        <span class="palette-swatch swatch-terra"></span>
+                        <span class="palette-name">Terra</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                    <button type="button" class="palette-option" data-palette="noite" aria-pressed="false">
+                        <span class="palette-swatch swatch-noite"></span>
+                        <span class="palette-name">Musgo</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                    <button type="button" class="palette-option" data-palette="neve" aria-pressed="false">
+                        <span class="palette-swatch swatch-neve"></span>
+                        <span class="palette-name">Folha</span>
+                        <span class="palette-check">✓</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button id="btn-sair" class="btn-logout">
+            <i>↗</i>
+            <span>Sair da conta</span>
+        </button>
+    </div>
+    <script th:src="@{/js/chat-flutuante.js?v=2}"></script>
+</nav>
+</body>
+</html>
+
+

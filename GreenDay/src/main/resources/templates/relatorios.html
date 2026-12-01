@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenDay - Relatorios</title>
+    <link rel="stylesheet" th:href="@{/css/index.css?v=4}">
+</head>
+<body>
+<nav th:replace="~{fragments/nav :: nav}"></nav>
+<main class="container">
+    <h1>Relatorios e recomendacoes</h1>
+    <section id="resumo-propriedade" class="card"></section>
+
+    <section class="dashboard-panel">
+        <div class="card-title">
+            <div>
+                <span class="section-kicker">RELATÓRIO EXECUTIVO</span>
+                <h2>Gerar relatório em Excel</h2>
+                <small class="chart-caption">O arquivo reúne irrigações, culturas, alertas, sugestões da IA e o cálculo de gastos com água e energia.</small>
+            </div>
+        </div>
+        <div class="modal-actions">
+            <label for="periodo-relatorio">Período</label>
+            <select id="periodo-relatorio">
+                <option value="DIARIO">Diário</option>
+                <option value="SEMANAL" selected>Semanal</option>
+                <option value="MENSAL">Mensal</option>
+            </select>
+            <button type="button" class="btn-primary" id="btn-gerar-relatorio">📊 Gerar relatório</button>
+            <span id="status-relatorio"></span>
+        </div>
+    </section>
+
+    <h2>Recomendacoes</h2>
+    <ul id="lista-recomendacoes"></ul>
+</main>
+<script th:src="@{/js/common.js}"></script>
+<script th:src="@{/js/relatorios.js}"></script>
+<script th:src="@{/js/nav.js}"></script>
+<script th:src="@{/js/app.js?v=3}"></script></body>
+</html>
+
+
