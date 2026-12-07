@@ -334,11 +334,16 @@ O principal propósito acadêmico foi consolidar os conhecimentos do curso na co
 
 O GreenDay foi desenvolvido coletivamente por uma equipe de estudantes. Cada integrante contribuiu com o planejamento, o desenvolvimento e a integração das partes do sistema.
 
-| Integrante | Responsabilidade principal |
-|---|---|
-| [Nome completo] | [Área de atuação no projeto] |
-| [Nome completo] | [Área de atuação no projeto] |
-| [Nome completo] | [Área de atuação no projeto] |
+| Integrante | GitHub | Responsabilidade principal |
+|---|---|---|
+| Maria Luiza Moreira | [@malumoreiras](https://github.com/malumoreiras) | Desenvolvimento do frontend e participação parcial no backend. |
+| Gabriel Henrique | [@gabrielsouza-30](https://github.com/gabrielsouza-30) | Desenvolvimento do frontend e participação parcial no backend. |
+| Francisco Jacob | [@Francisco-777](https://github.com/Francisco-777) | Desenvolvimento do frontend e participação parcial no backend. |
+| Amanda Oliveira | [@liriuswmandy-gif](https://github.com/liriuswmandy-gif) | Desenvolvimento do frontend e participação parcial no backend. |
+| Walter Prestes | [@walterprestes007-bot](https://github.com/walterprestes007-bot) | Desenvolvimento do backend. |
+| Davi Saraiva | [@davisrodrigues11-alt](https://github.com/davisrodrigues11-alt) | Desenvolvimento do backend e do sistema IoT. |
+| Diego Prates | [@PratesDiego](https://github.com/PratesDiego) | Desenvolvimento do backend. |
+| Eduardo Fernandez | [@EduardoFernandezEvangelista](https://github.com/EduardoFernandezEvangelista) | Desenvolvimento do backend e do sistema IoT. |
 
 Orientação: [nome do orientador, se houver].
 
